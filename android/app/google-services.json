@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "76127216848",
+    "firebase_url": "https://smart-door-f01c3-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "smart-door-f01c3",
+    "storage_bucket": "smart-door-f01c3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:76127216848:android:48819d49acd3057a5dead5",
+        "android_client_info": {
+          "package_name": "com.example.smart_access_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "76127216848-k65ean6k66cnc0gmt2a1282ga602raj3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDT8y8zNDTcOU4fANB3-7mWvOwg2bImWts"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "76127216848-k65ean6k66cnc0gmt2a1282ga602raj3.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
